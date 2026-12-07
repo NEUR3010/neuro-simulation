@@ -164,7 +164,7 @@
           <!-- Scenario 2: Written Response Box for Control Group -->
           <div id="s2ControlPanel" class="hidden bg-white border border-slate-200 rounded-xl p-4 mb-4">
             <label class="block text-xs font-bold text-slate-800 mb-1">
-              📝 Propose a Comparison Group for this TMS Experiment
+              📝 Propose a Comparison Group for this TMS Experiment!
             </label>
             <p class="text-xs text-slate-600 mb-3 leading-relaxed">
               What's a good comparison group or area to lead you to isolate what the TMS is actually doing?
@@ -521,15 +521,15 @@ Why it works: the clicking, vibration, and real magnetic stimulation are the sam
       const uniqueWords = new Set(words);
 
       if (text.length < 30 || words.length < 6) {
-        return "Give it a real attempt first. Write at least a full sentence describing your comparison group or area and why it would work.";
+        return "Give it your best guess first! Try writing a sentence or two about what you'd compare the TMS group to, and why you think it would work.";
       }
       if (uniqueWords.size < 5) {
-        return "Try explaining your idea in more detail, using different words.";
+        return "Try explaining your idea in more detail.";
       }
       // Catches keyboard-mashing like "asdfghjkl asdfghjkl"
       const avgWordLength = words.join("").length / words.length;
       if (avgWordLength > 12) {
-        return "That doesn't look like a real answer. Describe what you would compare the TMS condition against.";
+        return "This answer looks a little scrambled! Try writing your idea in a sentence or two, and a rough guess is totally fine.";
       }
       return null;
     }
